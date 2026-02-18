@@ -1,4 +1,5 @@
 Autonomous Vehicle Vision & Tracking System
+
 This project implements a robust computer vision pipeline for real-time detection, classification, and tracking of urban actors (pedestrians, cyclists, and cars). Developed as part of the Perception for Autonomous Systems course at DTU, the system is designed to handle real-world challenges like object occlusions and varying camera perspectives.
 +2
 
